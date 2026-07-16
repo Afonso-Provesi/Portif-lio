@@ -42,7 +42,7 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 ### Security and Feedback Table
 ![Security and Feedback Table](./assets/feedback-zucato-4.png)
 
-## Certificados
+## Certificates
 
 - [Udemy Full Stack](./assets/certificado-1.pdf)
 
