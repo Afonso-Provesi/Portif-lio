@@ -4,7 +4,7 @@ Welcome to my portfolio repository. This page highlights selected projects that 
 
 ## About Me
 
-I am a Computer Science Student with hands-on software development experience focused on practical solutions through academic and personal projects. I study **Digital Forensic Phonetics** and developed **full-stack engineering skills** to build solutions.
+I am a Computer Science Student with hands-on software development experience focused on practical solutions through academic and personal projects. I study **Digital Forensic Phonetics** and develop projects that combine software engineering, analysis, and applied technology.
 
 My work spans **TypeScript/Next.js web applications**, **database-backed systems**, **IoT applications**, **systems programming**, and **computer architecture fundamentals**.
 
@@ -12,17 +12,17 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 
 | Project | Main Technologies | Why It Matters |
 |---|---|---|
-| [feedbackZucato](https://github.com/Afonso-Provesi/feedbackZucato) | TypeScript, Next.js, Supabase (PostgreSQL), Vercel | Real client project built for a private clinic. Production deployment with authentication/MFA, patient feedback collection, and administrative analytics dashboard. |
-| [IOT-BLACKJACK](https://github.com/Afonso-Provesi/IOT-BLACKJACK) | Python, IoT, Computer Vision | End-to-end IoT project integrating camera/card reading and game result processing. I developed almost the entire system (except the frontend implementation). |
-| [projeto-so](https://github.com/Afonso-Provesi/projeto-so) | C, Operating Systems, Threads, Processes, Pipes | Systems programming project focused on concurrency and inter-process communication. I implemented atomic execution for critical sections and multithread logic for time tracking. |
-| [Gerenciador-de-Senhas](https://github.com/Afonso-Provesi/Gerenciador-de-Senhas) | Python, Security Basics | Personal project fully developed by me, focused on secure credential handling workflows and practical utility design. |
-| [Projeto-AED2](https://github.com/Afonso-Provesi/Projeto-AED2) | Data Structures & Algorithms | Academic project where I developed almost everything, demonstrating algorithmic thinking and core data-structure fundamentals. |
+| [feedbackZucato](https://github.com/Afonso-Provesi/feedbackZucato) | TypeScript, Next.js, Supabase (PostgreSQL), Vercel | Real client project built for a private clinic. Production deployment with admin dashboard, analytics, and sentiment-focused feedback workflows. |
+| [IOT-BLACKJACK](https://github.com/Afonso-Provesi/IOT-BLACKJACK) | Python, IoT, Computer Vision | End-to-end IoT project integrating camera/card reading and game result processing. I developed almost all implementation and project logic. |
+| [projeto-so](https://github.com/Afonso-Provesi/projeto-so) | C, Operating Systems, Threads, Processes, Pipes | Systems programming project focused on concurrency and inter-process communication. I implemented process/thread control and synchronization logic. |
+| [Gerenciador-de-Senhas](https://github.com/Afonso-Provesi/Gerenciador-de-Senhas) | Python, Security Basics | Personal project fully developed by me, focused on secure credential handling workflows and practical CLI/software structuring. |
+| [Projeto-AED2](https://github.com/Afonso-Provesi/Projeto-AED2) | Data Structures & Algorithms | Academic project where I developed almost everything, demonstrating algorithmic thinking and core data-structure implementation. |
 
 ## Additional Technical Projects
 
 | Project | Main Technologies | Technical Value |
 |---|---|---|
-| [ControladorDeArmaz-mAgro](https://github.com/Afonso-Provesi/ControladorDeArmaz-mAgro) | Python, Agritech Logic | Domain-focused warehouse/logistics control modeling for agribusiness scenarios. |
+| [ControladorDeArmaz-mAgro](https://github.com/Afonso-Provesi/ControladorDeArmaz-mAgro) | Python, Agritech Logic | Domain-focused warehouse/logistics control modeling for agribusiness scenarios. Strong applied problem decomposition. |
 | [LabAOCII](https://github.com/Afonso-Provesi/LabAOCII) | Assembly, Computer Architecture | Low-level programming exercises showing architecture and register-level reasoning. |
 | [gestaoStartup](https://github.com/Afonso-Provesi/gestaoStartup) | JavaScript | Product/workflow-oriented implementation and application organization practice. |
 | [Radioral](https://github.com/Afonso-Provesi/Radioral) | Python | Additional implementation practice with domain-specific logic. |
@@ -41,6 +41,13 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 
 ### Security and Feedback Table
 ![Security and Feedback Table](./assets/feedback-zucato-4.png)
+
+## Certificados
+
+- [Certificado 1](./assets/certificado-1.pdf)
+- [Certificado 2](./assets/certificado-2.pdf)
+- [Mini-curso 1](./assets/mini-curso-1.pdf)
+- [Mini-curso 2](./assets/mini-curso-2.pdf)
 
 ## Live Project Link
 
