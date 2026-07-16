@@ -44,10 +44,7 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 
 ## Certificados
 
-- [Certificado 1](./assets/certificado-1.pdf)
-- [Certificado 2](./assets/certificado-2.pdf)
-- [Mini-curso 1](./assets/mini-curso-1.pdf)
-- [Mini-curso 2](./assets/mini-curso-2.pdf)
+- [Udemy Full Stack](./assets/certificado-1.pdf)
 
 ## Live Project Link
 
