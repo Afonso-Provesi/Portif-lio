@@ -55,7 +55,7 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 ## Contact
 
 - GitHub: [Afonso-Provesi](https://github.com/Afonso-Provesi)
-- E-Mail: (afonsoprovesi38@gmail.com)
+- E-Mail: afonsoprovesi38@gmail.com
 
 ---
 
