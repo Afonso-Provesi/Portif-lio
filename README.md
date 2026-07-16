@@ -4,7 +4,7 @@ Welcome to my portfolio repository. This page highlights selected projects that 
 
 ## About Me
 
-I am a Software Developer focused on practical solutions through academic and personal projects. I study **Digital Forensic Phonetics** and developed **full-stack engineering skills** to build production-ready systems for internship opportunities.
+I am a Computer Science Student with hands-on software development experience focused on practical solutions through academic and personal projects. I study **Digital Forensic Phonetics** and developed **full-stack engineering skills** to build solutions.
 
 My work spans **TypeScript/Next.js web applications**, **database-backed systems**, **IoT applications**, **systems programming**, and **computer architecture fundamentals**.
 
@@ -55,6 +55,7 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 ## Contact
 
 - GitHub: [Afonso-Provesi](https://github.com/Afonso-Provesi)
+- E-Mail: (afonsoprovesi38@gmail.com)
 
 ---
 
