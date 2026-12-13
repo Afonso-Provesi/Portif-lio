@@ -14,6 +14,7 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 |---|---|---|
 | [feedbackZucato](https://github.com/Afonso-Provesi/feedbackZucato) | TypeScript, Next.js, Supabase (PostgreSQL), Vercel | Real client project built for a private clinic. Production deployment with admin dashboard, analytics, and sentiment-focused feedback workflows. |
 | [IOT-BLACKJACK](https://github.com/Afonso-Provesi/IOT-BLACKJACK) | Python, FastAPI, React, WebSocket, MQTT, Docker | Multi-room, real-time Blackjack platform with hub, table, and player terminals. Synchronizes browser actions and external MQTT terminals, supports device-based player ownership, automatic cleanup of disconnected players, and cloud deployment with Render/EMQX or AWS EC2. See the [deployment guide](https://github.com/Afonso-Provesi/IOT-BLACKJACK/blob/main/DEPLOY.md). |
+| [Regressao-Linear](https://github.com/Afonso-Provesi/Regressao-Linear) | Python, Pandas, NumPy, scikit-learn, Matplotlib, KaggleHub | Data science study using automobile data to explore relationships between vehicle weight, horsepower, and acceleration with simple linear regression. Includes model evaluation with R² and sample predictions. |
 | [projeto-so](https://github.com/Afonso-Provesi/projeto-so) | C, Operating Systems, Threads, Processes, Pipes | Systems programming project focused on concurrency and inter-process communication. I implemented process/thread control and synchronization logic. |
 | [Gerenciador-de-Senhas](https://github.com/Afonso-Provesi/Gerenciador-de-Senhas) | Python, Security Basics | Personal project fully developed by me, focused on secure credential handling workflows and practical CLI/software structuring. |
 | [Projeto-AED2](https://github.com/Afonso-Provesi/Projeto-AED2) | Data Structures & Algorithms | Academic project where I developed almost everything, demonstrating algorithmic thinking and core data-structure implementation. |
@@ -56,8 +57,8 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 ## Tech Stack Overview
 
 - **Languages:** TypeScript, Python, JavaScript, C, Assembly, Ruby
-- **Core Areas:** Full Stack Development, IoT, Systems Programming, Concurrency, Algorithms
-- **Infrastructure & Tools:** Next.js, Supabase/PostgreSQL, Vercel, FastAPI, React, MQTT, Docker, Git/GitHub
+- **Core Areas:** Full Stack Development, Data Science, IoT, Systems Programming, Concurrency, Algorithms
+- **Infrastructure & Tools:** Next.js, Supabase/PostgreSQL, Vercel, FastAPI, React, MQTT, Docker, Pandas, NumPy, scikit-learn, Git/GitHub
 
 ## Contact
 
