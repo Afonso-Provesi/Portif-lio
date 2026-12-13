@@ -13,7 +13,7 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 | Project | Main Technologies | Why It Matters |
 |---|---|---|
 | [feedbackZucato](https://github.com/Afonso-Provesi/feedbackZucato) | TypeScript, Next.js, Supabase (PostgreSQL), Vercel | Real client project built for a private clinic. Production deployment with admin dashboard, analytics, and sentiment-focused feedback workflows. |
-| [IOT-BLACKJACK](https://github.com/Afonso-Provesi/IOT-BLACKJACK) | Python, IoT, Computer Vision | End-to-end IoT project integrating camera/card reading and game result processing. I developed almost all implementation and project logic. |
+| [IOT-BLACKJACK](https://github.com/Afonso-Provesi/IOT-BLACKJACK) | Python, FastAPI, React, WebSocket, MQTT, Docker | Multi-room, real-time Blackjack platform with hub, table, and player terminals. Synchronizes browser actions and external MQTT terminals, supports device-based player ownership, automatic cleanup of disconnected players, and cloud deployment with Render/EMQX or AWS EC2. See the [deployment guide](https://github.com/Afonso-Provesi/IOT-BLACKJACK/blob/main/DEPLOY.md). |
 | [projeto-so](https://github.com/Afonso-Provesi/projeto-so) | C, Operating Systems, Threads, Processes, Pipes | Systems programming project focused on concurrency and inter-process communication. I implemented process/thread control and synchronization logic. |
 | [Gerenciador-de-Senhas](https://github.com/Afonso-Provesi/Gerenciador-de-Senhas) | Python, Security Basics | Personal project fully developed by me, focused on secure credential handling workflows and practical CLI/software structuring. |
 | [Projeto-AED2](https://github.com/Afonso-Provesi/Projeto-AED2) | Data Structures & Algorithms | Academic project where I developed almost everything, demonstrating algorithmic thinking and core data-structure implementation. |
@@ -57,7 +57,7 @@ My work spans **TypeScript/Next.js web applications**, **database-backed systems
 
 - **Languages:** TypeScript, Python, JavaScript, C, Assembly, Ruby
 - **Core Areas:** Full Stack Development, IoT, Systems Programming, Concurrency, Algorithms
-- **Infrastructure & Tools:** Next.js, Supabase/PostgreSQL, Vercel, Git/GitHub
+- **Infrastructure & Tools:** Next.js, Supabase/PostgreSQL, Vercel, FastAPI, React, MQTT, Docker, Git/GitHub
 
 ## Contact
 
